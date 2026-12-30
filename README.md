@@ -1,105 +1,14 @@
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:240046,100:00E5FF&height=190&section=header&text=VASANTHAN%20T&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=14&descAlignY=60&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=700&lines=Hello+World!+I%27m+Vasanthan.;I+Build.+I+Automate.+I+Innovate.;Data+Engineering+%7C+Cloud+%7C+DevOps;Turning+Complex+Problems+Into+Solutions."/>
-
-<br/>
-
-<a href="https://github.com/Vasanthan-2005">
-<img src="https://img.shields.io/badge/GITHUB-VASANTHAN--2005-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-00E5FF?style=for-the-badge&labelColor=0D1117"/>
-
-</div>
-
----
-
-### `01 / THE DEVELOPER`
-
-```yaml
-name: Vasanthan T
-role: Software Engineer
-location: India 🇮🇳
-
-working_on:
-  - Data Engineering
-  - Cloud Infrastructure
-  - Automation
-
-interested_in:
-  - DevOps & Platform Engineering
-  - Full Stack Development
-  - AI & LLMs
-
-mindset: "Build things that matter."
-```
-
-### `02 / TECH ARSENAL`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,dart,react,nextjs,nodejs,flutter,fastapi,azure,docker,jenkins,terraform,postgres,mongodb,git,github&theme=dark&perline=9"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AZURE_DATA_FACTORY-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/DATABRICKS-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-
-</div>
-
-### `03 / SELECTED PROJECTS`
-
-<div align="center">
-
-<a href="https://github.com/Vasanthan-2005/Expense-Tracker">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vasanthan-2005&repo=Expense-Tracker&theme=tokyonight&hide_border=true&bg_color=080B16"/>
-</a>
-
-<a href="https://github.com/Vasanthan-2005">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Vasanthan-2005&repo=FoodBillX&theme=tokyonight&hide_border=true&bg_color=080B16"/>
-</a>
-
-</div>
-
-| PROJECT | DESCRIPTION |
-|:--|:--|
-| IronLogs | Workout tracking & fitness analytics |
-| FoodBillX | Food expenses & nutrition tracking |
-| Expense Tracker | Personal finance management |
-| AI Recipe Assistant | Intelligent recipe recommendations |
-
-### `04 / GITHUB ANALYTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vasanthan-2005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00E5FF&icon_color=9B5CFF"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Vasanthan-2005&theme=tokyonight&hide_border=true&background=080B16&ring=00E5FF&fire=FF3CAC"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vasanthan-2005&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16"/>
-
-</div>
-
-### `05 / CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/Vasanthan-2005">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**`THINK DIFFERENTLY. ENGINEER FEARLESSLY.`**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:30106B,100:050505&height=110&section=footer"/>
-
-</div>
+<!--
+  Before publishing: replace YOUR-LINKEDIN-HANDLE (2 places).
+  Project tiles open your repository list filtered by name. Swap in exact repo URLs when you like.
+  Images are drawn by src/build.py. Edit the text there, not in the SVGs.
+-->
+<p align="center">
+<a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/hero-m.svg"><img align="top" width="100%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/hero.svg" alt="Vasanthan T. I do it by hand once. Then I wire it up."></picture></a>
+<a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/role-m.svg"><img align="top" width="50%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/role.svg" alt="Software Engineer, TechOps and Automation at JMAN Group"></picture></a><a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/link-github-m.svg"><img align="top" width="21.04%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/link-github.svg" alt="GitHub"></picture></a><a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/link-linkedin-m.svg"><img align="top" width="28.96%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/link-linkedin.svg" alt="LinkedIn"></picture></a>
+<a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/trace-m.svg"><img align="top" width="42.08%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/trace.svg" alt="A terminal traces a request from table to screen in five hops: Azure Data Factory ingests, Databricks transforms, PostgreSQL stores, FastAPI serves, React renders"></picture></a><a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/about-m.svg"><img align="top" width="57.92%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/about.svg" alt="About. I like the parts between systems. I’m a software engineer at JMAN Group, in TechOps and Automation. I’ve worked across data engineering, cloud, DevOps and full-stack, so I tend to follow a problem from the source table to the screen instead of stopping at my layer. Lately I’m curious about AI, automation, and engineering systems that still make sense once they scale."></picture></a>
+<a href="https://github.com/Vasanthan-2005?tab=repositories"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/stack-m.svg"><img align="top" width="100%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/stack.svg" alt="Stack. Programming: Python, JavaScript, TypeScript, Dart, SQL. Data engineering: Azure Data Factory, Databricks, Power BI, PostgreSQL. Cloud and DevOps: Azure, Docker, Jenkins, Terraform, Linux, Git, GitHub Actions. Development: React, Next.js, Node.js, FastAPI, Flutter, MongoDB. AI: Machine Learning, Scikit-learn, LLMs."></picture></a>
+<a href="https://github.com/Vasanthan-2005?tab=repositories&amp;q=recipe"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-recipe-m.svg"><img align="top" width="57.92%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-recipe.svg" alt="AI Cooking Recipe Assistant. Recommends recipes with a Scikit-learn model and an LLM wired in alongside it. Python, FastAPI, React, Scikit-learn, LLM."></picture></a><a href="https://github.com/Vasanthan-2005?tab=repositories&amp;q=ironlogs"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-ironlogs-m.svg"><img align="top" width="42.08%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-ironlogs.svg" alt="IronLogs. Workout tracker: sessions, exercise history and fitness analytics. Flutter."></picture></a>
+<a href="https://github.com/Vasanthan-2005?tab=repositories&amp;q=foodbillx"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-foodbillx-m.svg"><img align="top" width="42.08%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-foodbillx.svg" alt="FoodBillX. Food spending and nutrition, itemised on the same receipt. React, Node.js, MongoDB."></picture></a><a href="https://github.com/Vasanthan-2005?tab=repositories&amp;q=expense"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-expense-m.svg"><img align="top" width="57.92%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/project-expense.svg" alt="Expense Tracker. Personal expense management, mostly the slope between one payday and the next. Flutter, Node.js, MongoDB."></picture></a>
+<a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/activity-m.svg"><img align="top" width="50%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/activity.svg" alt="Activity: weekly GitHub contributions over the last 12 months, drawn as one line"></picture></a><a href="https://github.com/Vasanthan-2005"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/contact-github-m.svg"><img align="top" width="24.94%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/contact-github.svg" alt="Contact: GitHub"></picture></a><a href="https://www.linkedin.com/in/vasanthant><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/contact-linkedin-m.svg"><img align="top" width="25.06%" src="https://raw.githubusercontent.com/Vasanthan-2005/Vasanthan-2005/HEAD/assets/contact-linkedin.svg" alt="Contact: LinkedIn"></picture></a>
+</p>
